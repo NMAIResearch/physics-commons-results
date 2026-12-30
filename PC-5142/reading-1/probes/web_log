@@ -1,0 +1,46 @@
+30 December 2026. Reading only. Web tool, arXiv full text and GitHub public search. Query groups
+- Varchenko 2011 SIGMA 032 Lemma 4.2 unbalanced arrangement Milnor numbers. Orlik Terao Arrangements of Hyperplanes beta invariant projective Euler characteristic Springer.
+- G10, G₁₀, Zauner, dimension ten, common unbiased states, strong unextendibility, GeXi, affine Fourier, Golay and quaternary, Physics Commons PC-5142, in combinations. Included site:github.com/OpenRSI-Foundation/physics-commons. Full-text literature query mutually unbiased bases in dimension ten common states Hadamard G10(a) pair Zauner quaternary unextendible. Exact additional GitHub queries in search_out.
+- Critical points escaping, logarithmic degeneration, resonance, dense edges, likelihood drop, beta invariant, critical slopes, Sattelberger van der Veer, conservation of number holomorphic map. Inconclusive for priority of the argument.
+Opened in browser tool
+https://sigma-journal.com/2011/032/sigma11-032.pdf pp 15-17
+https://link.springer.com/book/10.1007/978-3-662-02772-1 preview
+https://arxiv.org/pdf/1204.5164 pp 8-9
+https://arxiv.org/pdf/2611.21188v2 theorem B, sections 3 and 4, table 2
+https://arxiv.org/pdf/2610.12180 section 4, corollary 6.2
+https://github.com/OpenRSI-Foundation/physics-commons/issues/ followed by 3423 3424 5999 6976 10738 11325 7646
+https://github.com/GeXi-hub/complex-hadamard-matrix-results
+https://arxiv.org/abs/2611.18232v2
+https://www.gokhanmergen.com/agentic-information-theory/papers/dimension10-mub-rigidity.html
+Formula image via curl -q -sSL https://arxiv.org/pdf/1204.5164 | pdftoppm -f 9 -l 9 -scale-to 1550 -singlefile -x 90 -y 340 -W 970 -H 275 -png - tmp/G_full
+Selected short source locators, lines clipped
+var
+L1200@P15: The weighted arrangement (A, a) will be called unbalanced if the
+L1201@P15: of A
+L1202@P15: ∨ is nonzero.
+L1206@P15: Lemma 4.1. If (A, a) is unbalanced, then all critical points
+L1248@P16: Lemma 4.2. If (A, a) is unbalanced, then µ(A, a) =
+L983@P14: Theorem 2.11 ([22]). Let W0 = Y . Let π1 :
+prior
+L30: This is a preview of subscription content, to check access.
+papers
+L99@P1: (i) exactly 3040 rays are unbiased to both I and F10;
+L557@P8: 400, 400 52 8 the only rays that may have unbiased
+L360@P7: Theorem 5.1. There are exactly 10 BH(4, 10) matrices, up to
+extra
+L438@P7: enclosures pairwise disjoint. Hence (4) has at least 34,940 distinct roots.
+sun2
+L1008@P17: For these fixed weights, the count theorem requires every nonempty dense
+more
+L149: Outside the zero set of a nonzero rational-coefficient polynomial of degree
+L140: Excluding a fourth unbiased basis, in fact even one unbiased ray,
+board
+[PC-5142] Solution: Strong unextendibility of G10 Zauner triples outside a finite algebraic
+[PC-5142] Solution: Two incident Butson transitions and 4-col obstruction in d =
+[PC-11614] Solution: Generic affine Fourier nonextension in d = 10 · Issue
+[PC-11804] Solution: An oriented volume obstruction, quantitative cyclotomic gap and four-phase exclusion
+[PC-5142] Partial result: Numerical MUB search in dimension `d=10` (`k=4`, `32` batches,
+[PC-11810] Solution: Squarefree monomial MUBs force a Fourier pair, excluding dimension ten
+GitHub - GeXi-hub/complex-hadamard-matrix-results: Complex Hadamard matrices, Fourier phase completion, mutually unbiased bases,
+late
+[2611.18232v2] Maximally Entangled Mutually Unbiased Bases in Bipartite Systems of Unequal Prime

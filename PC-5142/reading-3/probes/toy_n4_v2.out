@@ -1,0 +1,6 @@
+Toy n=4: {'B': 18, 'chi_U': -18, 'n_dep': 2, 'n_dense_w0': 2, 'M': 2, 'all_3_props': True, 'sv_gap': (0.0, np.float64(0.10321817916257786))}
+  w0[0]: F=[0, 2, 5, 6], |cp|=11.6272
+  w0[1]: F=[2, 3, 4, 5], |cp|=21.7016
+Stage 1 in_U=18 (B=18), Stage 2 in_U=16 (B-M=16), left_U=2
+  Leaving path -> w0[0]: dist_p=2.98e-08, dir_err_to_d*=6.50e-08
+  Leaving path -> w0[1]: dist_p=2.66e-05, dir_err_to_d*=5.85e-06

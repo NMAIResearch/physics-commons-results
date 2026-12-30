@@ -1,0 +1,11 @@
+case F6 (Fourier) n 6 prime with 10 digits, proved prime: p = 16653 2^17 + 1, 5^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 156 (Euler characteristic of the complement by inclusion-exclusion: -156 )
+3 dense edges of weight zero 0 of them circuit points with c != 0: M = 0
+4 listed 156 not proved 0
+  proved and distinct N 156 smallest separation 1.19e+00 largest enclosure 8.3e-25
+5 complete: 156 + 0 = 156
+6 solutions with all entries of modulus one 48
+7 possible partners per solution {partners: solutions} {4: 36, 12: 12} (window 2.6e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 1.197e-02
+VERDICT: NOT excluded by this test (a solution has 12 partners).
+seconds 0

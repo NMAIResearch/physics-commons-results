@@ -1,0 +1,57 @@
+tmp/F2.json tmp/F2.bin
+case F2 n 2 prime with 1 digits
+1 Hadamard matrix: yes
+2 upper count B 2
+3 dense edges of weight zero 0 of them circuit points with c != 0: M = 0
+4 listed 2 not proved 0
+  proved and distinct N 2 smallest separation 1.00e+01 largest enclosure 8.3e-25
+5 complete: 2 + 0 = 2
+6 solutions with all entries of modulus one 2
+7 possible partners per solution {partners: solutions} {0: 2} nearest other value of |<u,v>|^2/n^2 to 1/n: 5.000e-01
+VERDICT: excluded. A fourth basis needs 2 partners, no solution has more than 0.
+seconds 0
+exit 0
+tmp/F3.json tmp/F3.bin
+case F3 n 3 prime with 3 digits
+1 Hadamard matrix: yes
+2 upper count B 6
+3 dense edges of weight zero 0 of them circuit points with c != 0: M = 0
+4 listed 6 not proved 0
+  proved and distinct N 6 smallest separation 2.83e+00 largest enclosure 8.3e-25
+5 complete: 6 + 0 = 6
+6 solutions with all entries of modulus one 6
+7 possible partners per solution {partners: solutions} {3: 6} nearest other value of |<u,v>|^2/n^2 to 1/n: 3.333e-01
+VERDICT: NOT excluded by this test (a solution has 3 partners).
+seconds 0
+exit 3
+tmp/one.json roots/g.bin
+case G10['3/5+4/5i'] n 10 prime with 66 digits
+REFUSED: H is not a complex Hadamard matrix
+exit 1
+tmp/off.json roots/g.bin
+exit 1
+checker/cases/g.json tmp/near.bin
+case G10['3/5+4/5i'] n 10 prime with 66 digits
+1 Hadamard matrix: yes
+2 upper count B 47200
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 0
+REFUSED: two listed solutions are not told apart
+exit 1
+checker/cases/g2.json roots/g.bin
+case G10[5/13+12/13i] n 10 prime with 100 digits
+1 Hadamard matrix: yes
+2 upper count B 47200
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 47120
+REFUSED: some listed solutions are not proved
+exit 1
+checker/cases/g.json roots/g.bin --drop 1
+case G10['3/5+4/5i'] n 10 prime with 66 digits
+1 Hadamard matrix: yes
+2 upper count B 47200
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47119 not proved 0
+  proved and distinct N 47119 smallest separation 2.44e-04 largest enclosure 8.3e-25
+REFUSED: N+M=47199 is below B=47200; the list may be incomplete
+exit 1

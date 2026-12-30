@@ -1,0 +1,8 @@
+g centres 47120 strict upper powers M, normY, residual, dev 13 8 -90 -27
+g distinct, unit 1800 pairs 1619100 min abs(dot²-10) at 40 bits 148444605635996303412513996807623178580139039 /2^160 0.00010156992085694566
+g2 centres 47120 strict upper powers M, normY, residual, dev 8 8 -90 -35
+g2 distinct, unit 1440 pairs 1036080 min abs(dot²-10) at 40 bits 125200187132899781529162458544388116364971066 /2^160 8.56654443176329e-05
+g3 centres 47120 strict upper powers M, normY, residual, dev 8 10 -90 -35
+g3 distinct, unit 1360 pairs 924120 min abs(dot²-10) at 40 bits 111877404767358667737652730176099495341494941 /2^160 7.654962670563753e-05
+g4 centres 47120 strict upper powers M, normY, residual, dev 11 8 -90 -31
+g4 distinct, unit 1640 pairs 1343980 min abs(dot²-10) at 40 bits 232082795970752216659269866109310432929790210 /2^160 0.00015879749296387937

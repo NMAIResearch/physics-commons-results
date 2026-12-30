@@ -1,0 +1,5 @@
+basis size 10 additions 2 vertices 20 cross edges 100 internal 90
+d=2, dephased Fourier: |1+z|^2=2+2Re z=2, |1-z|^2=2-2Re z=2
+1j 1.0 2.0
+(-0-1j) 1.0 2.0
+cross product 0j

@@ -1,0 +1,15 @@
+| Input | Listed zeros | Listed unit rays | Upper bound on partners among listed rays | Checker |
+|---|---:|---:|---:|---|
+| b3 | 47,120 | 1,620 | 1 | Excluded |
+| b8 | 47,048 | 1,748 | 0 | Inconclusive |
+| b12 | 47,120 | 1,460 | 0 | Excluded |
+| g5 | 47,120 | 1,640 | 0 | Excluded |
+| g6 | 47,120 | 1,820 | 0 | Excluded |
+| g7 | 47,120 | 1,520 | 0 | Excluded |
+| g8 | 47,120 | 1,460 | 0 | Excluded |
+| g | 47,120 | 1,800 | 0 | Excluded |
+| g2 | 47,120 | 1,440 | 0 | Excluded |
+| g3 | 47,120 | 1,360 | 0 | Excluded |
+| g4 | 47,120 | 1,640 | 0 | Excluded |
+
+Successful cases 10 zeros 471200 unit rays 15760 unordered within-case comparisons 12518520

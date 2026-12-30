@@ -1,0 +1,41 @@
+b12 run vs maker True
+b3 run vs maker True
+b8 run vs maker True
+c1 run vs maker True
+c1 earlier output vs new True
+c2 run vs maker True
+c2 earlier output vs new True
+c3 run vs maker True
+c3 earlier output vs new True
+c4 run vs maker True
+c4 earlier output vs new True
+c5 run vs maker True
+c5 earlier output vs new True
+c6 run vs maker True
+c6 earlier output vs new True
+c7 run vs maker True
+c7 earlier output vs new True
+d run vs maker True
+d earlier output vs new True
+f10 run vs maker True
+f10 earlier output vs new True
+f5 run vs maker True
+f5 earlier output vs new True
+f6 run vs maker True
+f6 earlier output vs new True
+g run vs maker True
+g earlier output vs new True
+g2 run vs maker True
+g2 earlier output vs new True
+g3 run vs maker True
+g3 earlier output vs new True
+g4 run vs maker True
+g4 earlier output vs new True
+g5 run vs maker True
+g6 run vs maker True
+g7 run vs maker True
+g8 run vs maker True
+n run vs maker True
+n earlier output vs new True
+matched earlier 16 matched reruns 23 of total 23
+tests agree True

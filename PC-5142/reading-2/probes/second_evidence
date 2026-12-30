@@ -1,0 +1,9 @@
+30 December 2026. Instruction scope for this reading was the execution pocket and the two-step brief. No outside retrieval preflight or other project files opened. Direct reading only.
+Source opened via web tool and also via curl -q -sSL https://arxiv.org/pdf/2610.12180 -o tmp/sun.pdf
+https://arxiv.org/abs/2610.12180
+https://arxiv.org/pdf/2610.12180
+Web find terms were nonzero total weight, Corollary 6.2, zero weight and Milnor. Local full text via pdftotext -layout tmp/sun.pdf tmp/sun.txt (font warning). Search terms and results include dense, Varchenko, projective edge, circuit, weight.zero, zero.weight, critical point, logarithmic, exceptional divisor, unbalanced, blow.up, Milnor, Euler characteristic, Corollary 6.2, Proposition 4.1, weight condition, resonan, G10, boundary, tangent and specialization. See sun_matches and sun.txt. PDF p.18 confirmed in web tool. Examined summary, sections 3 to 6 and appendix B selectively. No general priority search in this round.
+Other checks from round2
+sha256sum -c SHA256SUMS
+python3 -B tmp/caveat.py
+python3 -B tmp/gram.py (initial draft tmp/detail_2.py had one unmatched closing parenthesis, corrected in gram.py)

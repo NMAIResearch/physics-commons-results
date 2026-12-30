@@ -1,0 +1,19 @@
+F5 distinct quadratic coefficients, true partners 150
+eps 0 max raw gap 1.7763568394002505e-15 raw step7 counts [15]
+certified unit 20 max refined gap 1.7763568394002505e-15 refined step7 counts [15]
+eps 1e-08 max raw gap 8.944271989719255e-08 raw step7 counts [0]
+certified unit 20 max refined gap 1.7763568394002505e-15 refined step7 counts [15]
+eps 1e-05 max raw gap 8.944325729753899e-05 raw step7 counts [0]
+certified unit 20 max refined gap 1.7763568394002505e-15 refined step7 counts [15]
+case F5 n 5 prime with 14 digits
+1 Hadamard matrix: yes
+2 upper count B 70
+3 dense edges of weight zero 0 of them circuit points with c != 0: M = 0
+4 listed 70 not proved 0
+  proved and distinct N 70 smallest separation 2.24e+00 largest enclosure 8.3e-25
+5 complete: 70 + 0 = 70
+6 solutions with all entries of modulus one 20
+7 possible partners per solution {partners: solutions} {15: 20} nearest other value of |<u,v>|^2/n^2 to 1/n: 2.000e-01
+VERDICT: NOT excluded by this test (a solution has 15 partners).
+seconds 0
+exit 3

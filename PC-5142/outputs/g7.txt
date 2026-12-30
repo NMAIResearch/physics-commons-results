@@ -1,0 +1,11 @@
+case G10(a = (-40-9i)/41) n 10 prime with 140 digits, proved prime: p = 1526685368952654483675591964447756760741622391991054958418197520416861 2^232 + 1, 5^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 47200 (Euler characteristic of the complement by inclusion-exclusion: -47200 )
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 0
+  proved and distinct N 47120 smallest separation 2.47e-04 largest enclosure 8.3e-25
+5 complete: 47120 + 80 = 47200
+6 solutions with all entries of modulus one 1520
+7 possible partners per solution {partners: solutions} {0: 1520} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 4.922e-08
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 0.
+seconds 51

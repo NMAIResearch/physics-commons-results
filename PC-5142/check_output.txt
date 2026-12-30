@@ -1,0 +1,178 @@
+== g: python3 -I -B check_pair.py cases/g.json roots/g.bin --procs 4
+case G10(a = (3+4i)/5) n 10 prime with 66 digits, proved prime: p = 318618382226490455405776079553777 2^111 + 1, 5^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 47200 (Euler characteristic of the complement by inclusion-exclusion: -47200 )
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 0
+  proved and distinct N 47120 smallest separation 2.44e-04 largest enclosure 8.3e-25
+5 complete: 47120 + 80 = 47200
+6 solutions with all entries of modulus one 1800
+7 possible partners per solution {partners: solutions} {0: 1800} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 1.016e-06
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 0.
+seconds 31
+
+== g2: python3 -I -B check_pair.py cases/g2.json roots/g2.bin --procs 4
+case G10(a = (5+12i)/13) n 10 prime with 100 digits, proved prime: p = 13947260237014437207761802190266156753892012598635 2^166 + 1, 3^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 47200 (Euler characteristic of the complement by inclusion-exclusion: -47200 )
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 0
+  proved and distinct N 47120 smallest separation 1.61e-05 largest enclosure 8.3e-25
+5 complete: 47120 + 80 = 47200
+6 solutions with all entries of modulus one 1440
+7 possible partners per solution {partners: solutions} {0: 1440} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 8.567e-07
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 0.
+seconds 38
+
+== g3: python3 -I -B check_pair.py cases/g3.json roots/g3.bin --procs 4
+case G10(a = (8+15i)/17) n 10 prime with 109 digits, proved prime: p = 445096828143936092654543601199338106759923521854087795 2^182 + 1, 3^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 47200 (Euler characteristic of the complement by inclusion-exclusion: -47200 )
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 0
+  proved and distinct N 47120 smallest separation 9.97e-05 largest enclosure 8.3e-25
+5 complete: 47120 + 80 = 47200
+6 solutions with all entries of modulus one 1360
+7 possible partners per solution {partners: solutions} {0: 1360} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 7.655e-07
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 0.
+seconds 39
+
+== g4: python3 -I -B check_pair.py cases/g4.json roots/g4.bin --procs 4
+case G10(a = (7+24i)/25) n 10 prime with 122 digits, proved prime: p = 2661224900005094199943783572654568030154122958944176000578227 2^204 + 1, 3^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 47200 (Euler characteristic of the complement by inclusion-exclusion: -47200 )
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 0
+  proved and distinct N 47120 smallest separation 5.73e-04 largest enclosure 8.3e-25
+5 complete: 47120 + 80 = 47200
+6 solutions with all entries of modulus one 1640
+7 possible partners per solution {partners: solutions} {0: 1640} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 1.588e-06
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 0.
+seconds 43
+
+== g5: python3 -I -B check_pair.py cases/g5.json roots/g5.bin --procs 4
+case G10(a = (20+21i)/29) n 10 prime with 127 digits, proved prime: p = 1491010669250231651687470312898102401744563160413970981404686725 2^212 + 1, 3^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 47200 (Euler characteristic of the complement by inclusion-exclusion: -47200 )
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 0
+  proved and distinct N 47120 smallest separation 6.38e-05 largest enclosure 8.3e-25
+5 complete: 47120 + 80 = 47200
+6 solutions with all entries of modulus one 1640
+7 possible partners per solution {partners: solutions} {0: 1640} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 1.951e-06
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 0.
+seconds 42
+
+== g6: python3 -I -B check_pair.py cases/g6.json roots/g6.bin --procs 4
+case G10(a = (-12+35i)/37) n 10 prime with 136 digits, proved prime: p = 26506897902386930759946534389140973820277286220265674164000812859209 2^226 + 1, 3^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 47200 (Euler characteristic of the complement by inclusion-exclusion: -47200 )
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 0
+  proved and distinct N 47120 smallest separation 2.16e-04 largest enclosure 8.3e-25
+5 complete: 47120 + 80 = 47200
+6 solutions with all entries of modulus one 1820
+7 possible partners per solution {partners: solutions} {0: 1820} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 3.369e-07
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 0.
+seconds 44
+
+== g7: python3 -I -B check_pair.py cases/g7.json roots/g7.bin --procs 4
+case G10(a = (-40-9i)/41) n 10 prime with 140 digits, proved prime: p = 1526685368952654483675591964447756760741622391991054958418197520416861 2^232 + 1, 5^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 47200 (Euler characteristic of the complement by inclusion-exclusion: -47200 )
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 0
+  proved and distinct N 47120 smallest separation 2.47e-04 largest enclosure 8.3e-25
+5 complete: 47120 + 80 = 47200
+6 solutions with all entries of modulus one 1520
+7 possible partners per solution {partners: solutions} {0: 1520} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 4.922e-08
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 0.
+seconds 51
+
+== g8: python3 -I -B check_pair.py cases/g8.json roots/g8.bin --procs 4
+case G10(a = (33-56i)/65) n 10 prime with 156 digits, proved prime: p = 116492953012388438121432627531226480201206729394728491528980671743679640383867 2^259 + 1, 5^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 47200 (Euler characteristic of the complement by inclusion-exclusion: -47200 )
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 0
+  proved and distinct N 47120 smallest separation 5.11e-04 largest enclosure 8.3e-25
+5 complete: 47120 + 80 = 47200
+6 solutions with all entries of modulus one 1460
+7 possible partners per solution {partners: solutions} {0: 1460} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 1.037e-06
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 0.
+seconds 54
+
+== b3: python3 -I -B check_pair.py cases/b3.json roots/b3.bin --procs 4
+case G10(a = exp(2 pi i 1/3)) n 10 prime with 41 digits, proved prime: p = 33881317890172013985 2^68 + 1, 7^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 47200 (Euler characteristic of the complement by inclusion-exclusion: -47200 )
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 0
+  proved and distinct N 47120 smallest separation 6.26e-05 largest enclosure 8.3e-25
+5 complete: 47120 + 80 = 47200
+6 solutions with all entries of modulus one 1620
+7 possible partners per solution {partners: solutions} {0: 1600, 1: 20} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 2.441e-07
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 1.
+seconds 32
+
+== b12: python3 -I -B check_pair.py cases/b12.json roots/b12.bin --procs 4
+case G10(a = exp(2 pi i 1/12)) n 10 prime with 41 digits, proved prime: p = 33881317890172013985 2^68 + 1, 7^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 47200 (Euler characteristic of the complement by inclusion-exclusion: -47200 )
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 0
+  proved and distinct N 47120 smallest separation 7.58e-05 largest enclosure 8.3e-25
+5 complete: 47120 + 80 = 47200
+6 solutions with all entries of modulus one 1460
+7 possible partners per solution {partners: solutions} {0: 1460} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 1.634e-06
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 0.
+seconds 35
+
+== b8: python3 -I -B check_pair.py cases/b8.json roots/b8.bin --procs 4
+case G10(a = exp(2 pi i 1/8)) n 10 prime with 41 digits, proved prime: p = 33881317890172013617 2^68 + 1, 3^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 47160 (Euler characteristic of the complement by inclusion-exclusion: -47160 )
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47048 not proved 0
+  proved and distinct N 47048 smallest separation 1.11e-04 largest enclosure 8.3e-25
+REFUSED: N+M=47128 is below B=47160; the list may be incomplete
+
+== f5: python3 -I -B check_pair.py cases/f5.json roots/f5.bin --procs 4
+case F5 (Fourier) n 5 prime with 14 digits, proved prime: p = 2842355 2^25 + 1, 3^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 70 (Euler characteristic of the complement by inclusion-exclusion: 70 )
+3 dense edges of weight zero 0 of them circuit points with c != 0: M = 0
+4 listed 70 not proved 0
+  proved and distinct N 70 smallest separation 2.24e+00 largest enclosure 8.3e-25
+5 complete: 70 + 0 = 70
+6 solutions with all entries of modulus one 20
+7 possible partners per solution {partners: solutions} {15: 20} (window 1.8e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 2.000e-01
+VERDICT: NOT excluded by this test (a solution has 15 partners).
+seconds 0
+
+== f6: python3 -I -B check_pair.py cases/f6.json roots/f6.bin --procs 4
+case F6 (Fourier) n 6 prime with 10 digits, proved prime: p = 16653 2^17 + 1, 5^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 156 (Euler characteristic of the complement by inclusion-exclusion: -156 )
+3 dense edges of weight zero 0 of them circuit points with c != 0: M = 0
+4 listed 156 not proved 0
+  proved and distinct N 156 smallest separation 1.19e+00 largest enclosure 8.3e-25
+5 complete: 156 + 0 = 156
+6 solutions with all entries of modulus one 48
+7 possible partners per solution {partners: solutions} {4: 36, 12: 12} (window 2.6e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 1.197e-02
+VERDICT: NOT excluded by this test (a solution has 12 partners).
+seconds 0
+
+== f10: python3 -I -B check_pair.py cases/f10.json roots/f10.bin --procs 4
+case F10 (Fourier) n 10 prime with 41 digits, proved prime: p = 33881317890172013985 2^68 + 1, 7^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 34940 (Euler characteristic of the complement by inclusion-exclusion: -34940 )
+3 dense edges of weight zero 0 of them circuit points with c != 0: M = 0
+4 listed 34940 not proved 0
+  proved and distinct N 34940 smallest separation 7.90e-04 largest enclosure 8.3e-25
+5 complete: 34940 + 0 = 34940
+6 solutions with all entries of modulus one 3040
+7 possible partners per solution {partners: solutions} {0: 2240, 8: 800} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 6.134e-05
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 8.
+seconds 26
+

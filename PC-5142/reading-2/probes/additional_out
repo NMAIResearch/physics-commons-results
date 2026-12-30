@@ -1,0 +1,21 @@
+b3 centres 47120 strict upper powers M, normY, residual, dev 7 10 -90 -37
+b3 candidate degrees among listed unit rays Counter({0: 1600, 1: 20})
+b3 distinct, unit 1620 pairs 1311390 min abs(dot²-10) at 40 bits 35677758189994884655526632685556047488581565 /2^160 2.441171277450781e-05
+b8 centres 47048 strict upper powers M, normY, residual, dev 7 10 -90 -38
+b8 candidate degrees among listed unit rays Counter({0: 1748})
+b8 distinct, unit 1748 pairs 1526878 min abs(dot²-10) at 40 bits 20508511712637325256597568142177169720533560 /2^160 1.4032493148684671e-05
+b12 centres 47120 strict upper powers M, normY, residual, dev 8 9 -90 -36
+b12 candidate degrees among listed unit rays Counter({0: 1460})
+b12 distinct, unit 1460 pairs 1065070 min abs(dot²-10) at 40 bits 238746035354496812955368847153469777565599760 /2^160 0.00016335666636030022
+g5 centres 47120 strict upper powers M, normY, residual, dev 8 8 -90 -35
+g5 candidate degrees among listed unit rays Counter({0: 1640})
+g5 distinct, unit 1640 pairs 1343980 min abs(dot²-10) at 40 bits 285076655138823158906107651329191119067712978 /2^160 0.0001950573628226994
+g6 centres 47120 strict upper powers M, normY, residual, dev 12 9 -90 -27
+g6 candidate degrees among listed unit rays Counter({0: 1820})
+g6 distinct, unit 1820 pairs 1655290 min abs(dot²-10) at 40 bits 49240773015407551842158348936236153253741042 /2^160 3.369190410578979e-05
+g7 centres 47120 strict upper powers M, normY, residual, dev 8 8 -90 -37
+g7 candidate degrees among listed unit rays Counter({0: 1520})
+g7 distinct, unit 1520 pairs 1154440 min abs(dot²-10) at 40 bits 7193855084305893994032904161413479682930135 /2^160 4.922235391705629e-06
+g8 centres 47120 strict upper powers M, normY, residual, dev 8 8 -90 -36
+g8 candidate degrees among listed unit rays Counter({0: 1460})
+g8 distinct, unit 1460 pairs 1065070 min abs(dot²-10) at 40 bits 151533838745333933642704537183055332691029540 /2^160 0.00010368365992533247

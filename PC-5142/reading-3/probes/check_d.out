@@ -1,0 +1,5 @@
+case D10['3/5+4/5i', '5/13+12/13i', '8/17+15/17i'] (label only: entries as given) n 10 prime with 47 digits, proved prime: p = 54824878614739202080827 2^79 + 1, 5^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 45408 (Euler characteristic of the complement by inclusion-exclusion: -45408 )
+3 dense edges of weight zero 36 of them circuit points with c != 0: M = 0
+REFUSED: a dense edge of weight zero that this method does not cover, {(#z=#y, rank): how many} {(4, 7): 18, (6, 9): 18}

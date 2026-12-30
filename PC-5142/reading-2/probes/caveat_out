@@ -1,0 +1,24 @@
+F5 zero-based index 3 e 5.854101966249685 r 8.271806125530277e-25 outer 0.000834523998736785 rhs -1.2060113295832984 unit code 0
+small numeric example c=2, delta=0, e=3 delta prime abs 0.75 alleged bound -1.5
+G window lower bound, strict 7.105427357601002e-13 printed 7.1e-13
+tests exit ['tests mended exit 0 17:50:03Z', 'tests first exit 0 17:51:24Z']
+first entries total 16 root digests 26
+raw checker times [('g', 'seconds 29'), ('g2', 'seconds 38'), ('g3', 'seconds 30'), ('g4', 'seconds 32')]
+f10 case F10 (Fourier) n 10 prime with 41 digits, proved prime: p = 33881317890172013985 2^68 + 1, 7^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 34940 (Euler characteristic of the complement by inclusion-exclusion: -34940 )
+3 dense edges of weight zero 0 of them circuit points with c != 0: M = 0
+4 listed 34940 not proved 0
+  proved and distinct N 34940 smallest separation 7.90e-04 largest enclosure 8.3e-25
+5 complete: 34940 + 0 = 34940
+6 solutions with all entries of modulus one 3040
+7 possible partners per solution {partners: solutions} {0: 2240, 8: 800} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 6.134e-05
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 8.
+seconds 18
+
+Sun pages 72                                                                          Mutually unbiased bases:
+                                              common states, completion, and extension obstructions
+
+                                                                                    Hao-Yu Sun1,2,3
+                                                               1
+                

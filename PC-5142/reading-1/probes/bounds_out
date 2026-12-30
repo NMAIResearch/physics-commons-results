@@ -1,0 +1,8 @@
+T=2^160, Y scale 2^60, outer 2^-74 inner 2^-78, unit cutoff 2^-78 reject 2^-75; K<=2^21 Y<=2^30
+J rounding <= 5.546678386772033e-31 < 2^-90? True
+g rounding <= 1.4693679385278594e-38 <2^-120? True
+L/(K^3 r) <= 40.00000000000001 <100
+dev <1/16, residual <2^-82, 400*Y*K^3*r < 1; q < 1/2
+pair 40 bits, vector complex error <2^-39; dot err <= 3.6379788070950217e-11
+squared err <2^-30? True threshold 2^-20
+F5 input shifts 1e-08 1e-05

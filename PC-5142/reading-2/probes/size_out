@@ -1,0 +1,21 @@
+Extra root checks K<=2^21, Y<=2^30, h=3/2^160, outer r=2^-74, inner r=2^-78
+Yg error 2.204051907791789e-38 <2^-120 True
+YJ error 8.32001758015805e-31 <2^-90 True
+Jacobian variation divided by K³ r at most 40.00000000000001 <100
+max product test 400*normY*K³*r<1; residual test <2^-82 dev <1/16; nonunit discrepancy >2^-75
+40 bits coordinate cut. complex error <2^-39, squared norm error <2^-30 True
+b8 budget difference 32
+nonempty example limits 5000 step 7 actual Q=4PB=200 real-entry series target 200 guard 6 angle extra 10
+g four-entry products count 12 rational denominators [1, 3125]
+g2 four-entry products count 12 rational denominators [1, 371293]
+g3 four-entry products count 12 rational denominators [1, 1419857]
+g4 four-entry products count 12 rational denominators [1, 9765625]
+g5 four-entry products count 12 rational denominators [1, 20511149]
+g6 four-entry products count 12 rational denominators [1, 69343957]
+g7 four-entry products count 12 rational denominators [1, 115856201]
+g8 four-entry products count 12 rational denominators [1, 1160290625]
+b3 four-entry products count 12 phase denominators [1, 2, 3, 4, 6, 12]
+b12 four-entry products count 12 phase denominators [1, 2, 3, 4, 6, 12]
+b8 four-entry products count 8 phase denominators [1, 2, 4, 8]
+distinct among successful Gaussian inputs 8
+b3 vs b12 same invariant? True

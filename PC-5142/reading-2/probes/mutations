@@ -1,0 +1,10 @@
+REFUSED: bad case file: no proof that the modulus is prime
+alter candidate to composite with minus-one witness, exit 1
+case F2 (Fourier) n 2 prime with 2 digits, proved prime: p = 5 2^3 + 1, 3^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+REFUSED: the two counts disagree: 2 -1
+change Euler count by one, exit 1
+case F2 (Fourier) n 2 prime with 2 digits, proved prime: p = 5 2^3 + 1, 3^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+REFUSED: the two counts disagree: 1 -2
+alter beta only, exit 1

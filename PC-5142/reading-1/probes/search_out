@@ -1,0 +1,22 @@
+2026-12-30 17:08:24.291711+00:00 https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+%22PC-5142%22&per_page=60
+5 False
+https://github.com/OpenRSI-Foundation/physics-commons/issues/6976 [PC-5142] Partial result: Numerical MUB search in dimension `d=10` (`k=4`, `32` batches, `384,000` restarts): best residual `best_loss =...
+https://github.com/OpenRSI-Foundation/physics-commons/issues/3423 [PC-5142] Solution: Two incident Butson transitions and 4-col obstruction in d = 10
+https://github.com/OpenRSI-Foundation/physics-commons/issues/11325 [PC-5142] Solution: Strong unextendibility of G10 Zauner triples outside a finite algebraic set, including a uniform Gaussian rational exclusion
+https://github.com/OpenRSI-Foundation/physics-commons/issues/7646 [Challenge] PC-5142: settled misses that arXiv:2611.18232's d=10 triple is strongly unextendible (updated in v2, 2026-12-22); missing/3x-duplicated so
+https://github.com/OpenRSI-Foundation/physics-commons/issues/4099 [PC-259] Solution: Eleven mutually unbiased bases in dimension 5832 and general abelian Hadamard-difference-matrix construction (partial result)
+2026-12-30 17:08:24.727397+00:00 https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+%22G10%22+%22Zauner%22&per_page=60
+1 False
+https://github.com/OpenRSI-Foundation/physics-commons/issues/11325 [PC-5142] Solution: Strong unextendibility of G10 Zauner triples outside a finite algebraic set, including a uniform Gaussian rational exclusion
+2026-12-30 17:08:25.099229+00:00 https://api.github.com/search/issues?q=%22mutually+unbiased%22+%22dimension+ten%22+created%3A%3E2026-12-20&per_page=60
+10 False
+https://github.com/OpenRSI-Foundation/physics-commons/issues/6976 [PC-5142] Partial result: Numerical MUB search in dimension `d=10` (`k=4`, `32` batches, `384,000` restarts): best residual `best_loss =...
+https://github.com/OpenRSI-Foundation/physics-commons/issues/10913 [New problem] Are four mutually unbiased qutrit bases maximally incompatible under arbitrary noise?
+https://github.com/OpenRSI-Foundation/physics-commons/issues/13227 [New problem] Can a quantum state look the same in every mutually unbiased basis when the dimension is a prime 1 mod 4?
+https://github.com/OpenRSI-Foundation/physics-commons/issues/5999 [PC-11804] Solution: An oriented volume obstruction, quantitative cyclotomic gap and four-phase exclusion in dimension ten
+https://github.com/OpenRSI-Foundation/physics-commons/issues/10934 [PC-10471] Solution: Two-block obstructions to a fourth basis and an isolation radius for Pauli triples
+https://github.com/OpenRSI-Foundation/physics-commons/issues/10738 [PC-11810] Solution: Squarefree monomial MUBs force a Fourier pair, excluding dimension ten conditional on Yang et al.
+https://github.com/OpenRSI-Foundation/physics-commons/issues/7646 [Challenge] PC-5142: settled misses that arXiv:2611.18232's d=10 triple is strongly unextendible (updated in v2, 2026-12-22); missing/3x-duplicated so
+https://github.com/OpenRSI-Foundation/physics-commons/issues/11325 [PC-5142] Solution: Strong unextendibility of G10 Zauner triples outside a finite algebraic set, including a uniform Gaussian rational exclusion
+https://github.com/OpenRSI-Foundation/physics-commons/issues/11585 [PC-91225] Solution: No perfect quantum protractor exists for spin 4, nor for spins 9/2, 5, 11/2 and 6 (exact proofs)
+https://github.com/OpenRSI-Foundation/physics-commons/issues/12085 [PC-91240] Solution: Strict local optimality of the qutrit MUB triple for arbitrary POVMs and an analytic 0.698883 upper bound

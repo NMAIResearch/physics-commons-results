@@ -1,0 +1,22 @@
+PASS  F2, roots +-i: excluded (dimension 2 has at most 3 bases): exit 0; VERDICT: excluded. A fourth basis needs 2 partners, no solution has more than 0.
+PASS  F3, six roots: NOT excluded (dimension 3 has four bases): exit 3; VERDICT: NOT excluded by this test (a solution has 3 partners).
+PASS  F2 at centre (2^-160,1): computed B[0][0] within the bound hb of the true value: exit True; computed 0/2^160, true 1/(2^160+1), error 6.84e-49, bound 1.37e-48
+PASS  one entry of G10 negated, family given: refused (entries disagree with family): exit 1; REFUSED: bad case file: the entries do not agree with the family and parameter given
+PASS  one entry of G10 negated, no family: refused (not Hadamard): exit 1; REFUSED: H is not a complex Hadamard matrix
+PASS  entry (3+5i)/5: refused explicitly: exit 1; REFUSED: bad case file: an entry is not of modulus one
+PASS  parameter (5+12i)/13 with the entries of (3+4i)/5: refused: exit 1; REFUSED: bad case file: the entries do not agree with the family and parameter given
+PASS  root 5 replaced by a neighbour of root 4: refused: exit 1; REFUSED: two listed solutions are not told apart
+PASS  roots of g given for g2: refused: exit 1; REFUSED: some listed solutions are not proved
+PASS  one root dropped: refused (N + M below B): exit 1; REFUSED: N+M=47199 is below B=47200; the list may be incomplete
+PASS  python -O: refused: exit 1; REFUSED: assertions are switched off (python -O); run without -O
+PASS  F5 roots moved by 1e-8: NOT excluded (15 partners kept): exit 3; VERDICT: NOT excluded by this test (a solution has 15 partners).
+PASS  certified exp(-2 pi i e/q) agree with math.cos/sin to 1e-15 for q in 4,5,8,10,12,20: exit True; largest difference 6.0e-16
+PASS  composite certificates: none of 137064 accepted below 5000; forged 15 = 7 2^1 + 1 refused: exit 1; REFUSED: bad case file: no proof that the modulus is prime
+PASS  Euler count changed by one: refused (the two counts disagree): exit 1; REFUSED: the two counts disagree: 2 -1
+PASS  b3 with the float numerator 1.00000000000000001: refused: exit 1; REFUSED: bad case file: the family parameter must be whole numbers
+PASS  b3 with the Boolean numerator true: refused: exit 1; REFUSED: bad case file: the family parameter must be whole numbers
+PASS  a float entry 0.0 in F2: refused: exit 1; REFUSED: bad case file: q and the entries must be whole numbers
+PASS  empty list for F2: refused (N + M below B), no traceback: exit 1; REFUSED: N+M=0 is below B=2; the list may be incomplete
+PASS  largest finite seed for F2: refused (not proved), no traceback: exit 1; REFUSED: some listed solutions are not proved
+PASS  --drop 7 for a list of 2: refused, no traceback: exit 1; REFUSED: --drop is outside the list
+21 of 21 tests pass

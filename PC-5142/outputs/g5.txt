@@ -1,0 +1,11 @@
+case G10(a = (20+21i)/29) n 10 prime with 127 digits, proved prime: p = 1491010669250231651687470312898102401744563160413970981404686725 2^212 + 1, 3^((p-1)/2) = -1 mod p (Proth)
+1 Hadamard matrix: yes
+2 upper count B 47200 (Euler characteristic of the complement by inclusion-exclusion: -47200 )
+3 dense edges of weight zero 80 of them circuit points with c != 0: M = 80
+4 listed 47120 not proved 0
+  proved and distinct N 47120 smallest separation 6.38e-05 largest enclosure 8.3e-25
+5 complete: 47120 + 80 = 47200
+6 solutions with all entries of modulus one 1640
+7 possible partners per solution {partners: solutions} {0: 1640} (window 7.1e-13) nearest other value of |<u,v>|^2/n^2 to 1/n: 1.951e-06
+VERDICT: excluded. A fourth basis needs 10 partners, no solution has more than 0.
+seconds 42
